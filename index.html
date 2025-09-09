@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My 3D Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+
+    .d1{
+        width: 72.5rem;
+        height: 90px;
+        color: red;
+        background-color: #ff8000;
+        border: 2px solid red;
+        margin-right: 11px;
+    }
+    header {
+      text-align: center;
+      padding: 50px;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #ff6a00;
+    }
+    nav {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff6a00;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+ 
+    .gallery video {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+  transition: transform 0.3s;
+}
+.gallery video:hover {
+  transform: scale(1.05);
+}
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="d1" ></div>
+    <h1>Navaneeth’s 3D Portfolio</h1>
+    <p>Showcasing my 3D designs and creative journey</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" style="text-align:center; padding:50px;">
+    <h2>About Me</h2>
+    <p>Hello! I'm a 3D designer passionate about creating realistic models and animations. 
+    I use Blender,Also worked with Premier pro,photoshop </p>
+  </section>
+
+  <section id="portfolio">
+    <h2 style="text-align:center;">Portfolio</h2>
+    <div class="gallery">
+      <img src="./showroom.png" alt="3D Design 1">
+      <img src="./home.png" alt="3D Design 2">
+      <img src="./bird.png" alt="bird 3d">
+    </div>
+<div class="gallery">
+  <video controls>
+    <source src="./carr.mp4" type="video/mp4">
+  </video>
+
+
+  </section>
+
+  <section id="contact" style="text-align:center; padding:50px;">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:navaneethdev33@gmail.com">navaneethdev33@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/obbanti_manushya" target="_blank">Navaneeth Dev</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Navaneeth | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
